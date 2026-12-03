@@ -12,21 +12,21 @@
 
 ---
 
-## 🎧 Über uns
+## 🎧 About us
 
-**BreathFM** ist ein Webradio mit rund um die Uhr laufendem Programm, Live-Shows und einer eigenen Community.
-Hier findest du den Code hinter dem Sender: Website, Backend, Discord-Bot und die Audio-Infrastruktur.
+**BreathFM** is a web radio with a 24/7 program, live shows and a community of its own.
+Here you find the code behind the station: website, backend, Discord bot and the audio infrastructure.
 
-## 🧩 Was wir bauen
+## 🧩 What we build
 
-| | Projekt | Beschreibung |
+| | Project | Description |
 |---|---|---|
-| 🌐 | **Website** | Next.js-Frontend mit Player, Sendeplan und Live-Infos |
-| ⚙️ | **Backend & API** | NestJS-Dienste für Now-Playing, Live-Shows und Community-Funktionen |
-| 🤖 | **Discord-Bot** | Spielt BreathFM in Voice-Channels, mit Slash-Commands, Songwünschen und mehrsprachigen Meldungen |
-| 🔊 | **[aerolink](https://github.com/BreathFM/aerolink)** | Quelloffener Lavalink-v4-kompatibler Audio-Node in Rust: ein Upstream-Stream pro URL, geteilt über alle Server |
+| 🌐 | **Website** | Next.js frontend with player, schedule and live info |
+| ⚙️ | **Backend & API** | NestJS services for now playing, live shows and community features |
+| 🤖 | **Discord-Bot** | Plays BreathFM in voice channels, with slash commands, song requests and multilingual messages |
+| 🔊 | **[aerolink](https://github.com/BreathFM/aerolink)** | Open-source Lavalink v4 compatible audio node in Rust: one upstream stream per URL, shared across all servers |
 
-## 🛠️ Tech-Stack
+## 🛠️ Tech stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=4ccdc9)
 ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -37,10 +37,10 @@ Hier findest du den Code hinter dem Sender: Website, Backend, Discord-Bot und di
 ![Redis](https://img.shields.io/badge/Redis-0a0a0a?style=flat-square&logo=redis&logoColor=white)
 ![AzuraCast](https://img.shields.io/badge/AzuraCast-0a0a0a?style=flat-square&logoColor=white)
 
-## 🤝 Mitmachen
+## 🤝 Contributing
 
-Fehler gefunden oder eine Idee? Öffne ein Issue im jeweiligen Repository. Pull Requests sind willkommen,
-bei größeren Änderungen bitte vorher kurz per Issue abstimmen.
+Found a bug or have an idea? Open an issue in the relevant repository. Pull requests are welcome;
+for bigger changes please discuss them in an issue first.
 
 ---
 
