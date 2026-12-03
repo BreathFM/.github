@@ -24,7 +24,7 @@ Hier findest du den Code hinter dem Sender: Website, Backend, Discord-Bot und di
 | 🌐 | **Website** | Next.js-Frontend mit Player, Sendeplan und Live-Infos |
 | ⚙️ | **Backend & API** | NestJS-Dienste für Now-Playing, Live-Shows und Community-Funktionen |
 | 🤖 | **Discord-Bot** | Spielt BreathFM in Voice-Channels, mit Slash-Commands, Songwünschen und mehrsprachigen Meldungen |
-| 🔊 | **[aerolink](https://github.com/Optischa/aerolink)** | Quelloffener Lavalink-v4-kompatibler Audio-Node in Rust: ein Upstream-Stream pro URL, geteilt über alle Server |
+| 🔊 | **[aerolink](https://github.com/BreathFM/aerolink)** | Quelloffener Lavalink-v4-kompatibler Audio-Node in Rust: ein Upstream-Stream pro URL, geteilt über alle Server |
 
 ## 🛠️ Tech-Stack
 
