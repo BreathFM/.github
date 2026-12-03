@@ -15,11 +15,7 @@
 **BreathFM** is a web radio, on air 24/7 at **[breathfm.de](https://breathfm.de)**. Tune in on the website or in Discord
 and enjoy your breathtaking mix.
 
-## 🔊 Open source
-
-| | Project | Description |
-|---|---|---|
-| 🔊 | **[aerolink](https://github.com/BreathFM/aerolink)** | Lavalink v4 compatible audio node in Rust: one upstream stream per URL, shared across all servers. Ships as a Docker image on GHCR. |
+Our audio node for Discord radio bots is open source: **[aerolink](https://github.com/BreathFM/aerolink)**, a Lavalink v4 compatible node written in Rust.
 
 ## 🤝 Contributing
 
