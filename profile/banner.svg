@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="BreathFM – Dein atemberaubender Mix">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" x2="1">
+      <stop offset="0" stop-color="#30817f" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#4ccdc9"/>
+      <stop offset="1" stop-color="#30817f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4ccdc9" stop-opacity="0.28"/><stop offset="1" stop-color="#4ccdc9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <ellipse cx="600" cy="320" rx="520" ry="150" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#wave)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M0 230 C150 170 250 290 400 230 S650 170 800 230 S1050 290 1200 230">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 230 C150 170 250 290 400 230 S650 170 800 230 S1050 290 1200 230;M0 230 C150 290 250 170 400 230 S650 290 800 230 S1050 170 1200 230;M0 230 C150 170 250 290 400 230 S650 170 800 230 S1050 290 1200 230"/>
+    </path>
+    <path opacity=".5" d="M0 255 C150 205 250 305 400 255 S650 205 800 255 S1050 305 1200 255">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 255 C150 205 250 305 400 255 S650 205 800 255 S1050 305 1200 255;M0 255 C150 305 250 205 400 255 S650 305 800 255 S1050 205 1200 255;M0 255 C150 205 250 305 400 255 S650 205 800 255 S1050 305 1200 255"/>
+    </path>
+  </g>
+  <text x="600" y="150" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="84" font-weight="800" fill="#ffffff" letter-spacing="-2">Breath<tspan fill="#4ccdc9">FM</tspan></text>
+  <text x="600" y="200" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="26" fill="#a1a1aa">Dein atemberaubender Mix</text>
+</svg>
